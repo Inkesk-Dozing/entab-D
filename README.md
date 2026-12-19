@@ -3,6 +3,7 @@
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Manifest](https://img.shields.io/badge/Manifest-V3-success.svg)](manifest.json)
 [![Chrome](https://img.shields.io/badge/Platform-Google_Chrome-orange.svg)](https://www.google.com/chrome/)
+[![GitHub Stars](https://img.shields.io/github/stars/Inkesk-Dozing/entab-D?style=social)](https://github.com/Inkesk-Dozing/entab-D)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 **Entab-D** is an intelligent, privacy-first Chrome extension (Manifest V3) designed to declutter browser sessions through automated rule grouping, smart deduplication, on-device Chrome Built-in AI classification, and spatial workspace knowledge mapping. Built with zero third-party telemetry.
@@ -119,7 +120,7 @@ Technical specifications and architectural plans are maintained in [`/docs`](doc
 
 ## Production Issue Specifications (`docs/issues/`)
 
-### Part I: MVP 1 — Hardened Deterministic Foundation
+### Part I: MVP 1: Hardened Deterministic Foundation
 - [Issue 001: Manifest Module Resolution & Missing Assets](docs/issues/001-fix-manifest-module-resolution-and-missing-assets.md)
 - [Issue 002: Service Worker Lifecycle & State Persistence](docs/issues/002-fix-service-worker-lifecycle-and-state-persistence.md)
 - [Issue 003: Dynamic Tab Re-evaluation on Rule Updates](docs/issues/003-fix-dynamic-tab-reevaluation-on-rule-updates.md)
@@ -141,7 +142,7 @@ Technical specifications and architectural plans are maintained in [`/docs`](doc
 - [Issue 019: Tab Productivity Visualizer & Analytics](docs/issues/019-ui-tab-analytics-dashboard-and-productivity-visualizer.md)
 - [Issue 020: Automated Chrome Web Store Packaging Pipeline](docs/issues/020-chore-automated-chrome-web-store-packaging-and-release-pipeline.md)
 
-### Part II: MVP 2 — Cognitive AI Workspace Layer
+### Part II: MVP 2: Cognitive AI Workspace Layer
 - [Issue 021: On-Device Tab Classification via Chrome Built-in AI (Prompt API / Gemini Nano)](docs/issues/021-feat-chrome-built-in-ai-prompt-api-integration.md)
 - [Issue 022: WebGPU Local Embeddings & Semantic Unsupervised Tab Clustering](docs/issues/022-feat-local-embeddings-and-semantic-tab-clustering.md)
 - [Issue 023: Generative Group Labeling & Contextual Title Auto-Generation](docs/issues/023-feat-smart-auto-naming-of-unlabeled-tab-groups.md)
@@ -160,3 +161,7 @@ Technical specifications and architectural plans are maintained in [`/docs`](doc
 - [Contributing Guidelines](CONTRIBUTING.md)
 - [Security Policy](SECURITY.md)
 - [Apache 2.0 License](LICENSE)
+
+---
+
+<sub>Built by <a href="https://github.com/Inkesk-Dozing">@Inkesk-Dozing</a>. Also check out <a href="https://github.com/Inkesk-Dozing/LeetLogger">LeetLogger</a> and <a href="https://github.com/Inkesk-Dozing/Resume-and-Thread">Resume &amp; Thread</a> for more local-first Chrome extensions.</sub>
